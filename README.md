@@ -1,6 +1,6 @@
 # Anshul Sharma — Cybersecurity Portfolio
 
-Official portfolio for Anshul Sharma, an ethical hacker, penetration tester, VAPT analyst and certified SOC analyst from Jaipur, India.
+Official portfolio for **Anshul Sharma — Ethical Hacker, Penetration Tester and SOC Analyst** from Jaipur, India.
 
 - Website: https://anshulsharmaofficial001.github.io/
 - Profile: https://anshulsharmaofficial001.github.io/about-anshul-sharma.html

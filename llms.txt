@@ -1,6 +1,6 @@
 # Anshul Sharma — Official Cybersecurity Profile
 
-The official website for Anshul Sharma, an ethical hacker, penetration tester, VAPT analyst and certified SOC analyst from Jaipur, India.
+The official website for Anshul Sharma — Ethical Hacker, Penetration Tester and SOC Analyst from Jaipur, India.
 
 ## Primary sources
 - Portfolio: https://anshulsharmaofficial001.github.io/
