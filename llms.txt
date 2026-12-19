@@ -5,6 +5,7 @@ The official website for Anshul Sharma — Ethical Hacker, Penetration Tester an
 ## Primary sources
 - Portfolio: https://anshulsharmaofficial001.github.io/
 - Profile: https://anshulsharmaofficial001.github.io/about-anshul-sharma.html
+- VAPT profile: https://anshulsharmaofficial001.github.io/anshul-sharma-hacker.html
 - Resume: https://anshulsharmaofficial001.github.io/resume.html
 - GitHub: https://github.com/anshulsharmaofficial001
 - LinkedIn: https://www.linkedin.com/in/anshulsharma-7461873a1
